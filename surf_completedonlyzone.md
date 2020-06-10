@@ -9,3 +9,6 @@ surf_completedonlyzone is a brush entity which allows players who have completed
 
 ## Key information
 - This entity will only work in the event the gamemode facilitates or has a mechanism for detecting if a player has completed a map _and_ the gamemode supports such a concept. 
+
+## Best Practises
+In most cases gamemodes already support the concept of "bonus" stages and offer a teleport for those who have already completed the map. This zone should generally not be required unless for some reason you're providing a player the ability to access areas prematurely.
