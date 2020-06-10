@@ -13,4 +13,4 @@ surf_startlinezone is a brush entity which operates as the 'starting line'. This
 This entity has no key / value pairs. 
 
 ## Best Practises
-- In most cases you will only need one of these present in a given map. If your launch pad has a curved start then you can use multiple to form one big starting zone. 
+- In most cases you will only need one of these present in a given map. If your launch pad has a curved start then you can use multiple to form one elongated starting line.
