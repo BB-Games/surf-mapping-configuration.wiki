@@ -7,8 +7,9 @@ surf_stagezone is a brush entity that controls the entire stage / checkpoint sys
 - spawnpos - A hammer-compatible vector that suggests where we should place the player if they wish to go to that stage.
 
 ## Key information
-- At least surf_stagezone must always exist. 
+- At least one surf_stagezone must always exist. 
 - The final stage zone is always considered to be the final [surf_splitzone](https://github.com/BB-Games/surf-mapping-configuration/wiki/surf_splitzone)
+   - Any logic for handling the player "completing the map" should be handled here. 
 
 ## Best Practises
 - A stage spawnpos is always considered to be on the launch platform, with the actual brush representing the stage being on the landing platform. 
