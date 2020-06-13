@@ -14,6 +14,7 @@ surf_splitzone is a brush entity which controls the start and end of a players s
 - A both type zone is considered to be an end-zone first and then a start-zone second. This means that the splitid should match the previous `start` or `both` zone.
 - The very last [surf_stagezone](https://github.com/BB-Games/surf-mapping-configuration/wiki/surf_stagezone) is always considered to be an `end` type with whatever the highest split ID is (this is calculated by the gamemode). 
 - Multiple brush entities with the same ID and type can be used if you need to cover a platform that is of an non-standard shape.
+- This brush is not essential to the gamemode and is only required to enable splits. 
 
 ## Best Practises
 - On staged maps a `start` zone should be placed at the last possible moment a player can leave the platform and an `end` zone should be placed at the first possible moment a player could land on the platform.
